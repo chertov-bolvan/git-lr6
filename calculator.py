@@ -5,10 +5,10 @@ def get_number(prompt):
 
 def choose_operation():
     print("Выберите операцию:")
-    print("1. +")
-    print("2. -")
-    print("3. *")
-    print("4. /")
+    print("1. Сложение (+)")
+    print("2. Вычитание (-)")
+    print("3. Умножение (*)")
+    print("4. Деление (/)")
     return int(input("Операция: "))
 
 
