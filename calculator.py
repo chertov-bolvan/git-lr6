@@ -1,9 +1,9 @@
 def get_number(prompt):
-    value = input(prompt)
-    if not value.isdigit():
-        print("Ошибка: введите число")
-        return 0
-    return int(value)
+    while True:
+        value = input(prompt)
+        if value.isdigit():
+            return int(value)
+        print("Ошибка, попробуйте снова")
 
 
 def choose_operation():
