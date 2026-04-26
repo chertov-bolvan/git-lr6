@@ -31,6 +31,8 @@ def print_result(result):
 
 
 def main():
+    print("=== КАЛЬКУЛЯТОР v1 ===")
+
     first = get_number("Введите первое число: ")
     second = get_number("Введите второе число: ")
 
