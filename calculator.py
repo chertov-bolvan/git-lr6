@@ -32,6 +32,8 @@ def print_result(result):
 
 
 def main():
+    print("Добро пожаловать в калькулятор!")
+
     first = get_number("Введите первое число: ")
     second = get_number("Введите второе число: ")
 
