@@ -1,5 +1,8 @@
 def get_number(prompt):
     value = input(prompt)
+    if not value.isdigit():
+        print("Ошибка: введите число")
+        return 0
     return int(value)
 
 
