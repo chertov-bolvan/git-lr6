@@ -42,5 +42,7 @@ def main():
 
     print_result(result)
 
+    print("Спасибо за использование калькулятора!")
+
 
 main()
