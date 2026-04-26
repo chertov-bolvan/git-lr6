@@ -22,6 +22,8 @@ def calculate(a, b, op):
         case 3:
             return a * b
         case 4:
+            if b == 0:
+                return None  # дополнить этим
             return a / b
         case _:
             return None
