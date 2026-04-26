@@ -37,6 +37,7 @@ def print_result(result):
 
 
 def main():
+    # основной сценарий работы
     first = get_number("Введите первое число: ")
     second = get_number("Введите второе число: ")
 
