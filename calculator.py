@@ -30,7 +30,7 @@ def calculate(a, b, op):
 
 
 def print_result(result):
-    print("Результат:", result)
+    print("Результат =", result)  # приоритет: удалить это
 
 
 def main():
