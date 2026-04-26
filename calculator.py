@@ -24,6 +24,9 @@ def calculate(a, b, op):
         case 3:
             return a * b
         case 4:
+            if b == 0:
+                print("Ошибка: деление на 0")
+                return 0
             return a / b
         case _:
             return None
