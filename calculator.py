@@ -27,7 +27,7 @@ def calculate(a, b, op):
 
 
 def print_result(result):
-    print("Результат:", result)
+    print(f"Результат: {result}")
 
 
 def main():
