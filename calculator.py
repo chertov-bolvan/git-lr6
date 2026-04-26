@@ -4,13 +4,8 @@ def get_number(prompt):
 
 
 def choose_operation():
-    print("Выберите операцию:")
-    print("1. +")
-    print("2. -")
-    print("3. *")
-    print("4. /")
-    print("5. ^")
-    return int(input("Операция: "))
+    print("Выберите операцию: +, -, *, /, ^")
+    return int(input("Операция (1-5): "))
 
 
 def calculate(a, b, op):
