@@ -7,7 +7,7 @@ def choose_operation():
     print("Выберите операцию: +, -, *, /, ^")
     return int(input("Операция (1-5): "))
 
-
+# Логика вычислений
 def calculate(a, b, op):
     match op:
         case 1:
